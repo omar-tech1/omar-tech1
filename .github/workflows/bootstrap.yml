@@ -1,0 +1,33 @@
+name: bootstrap
+on:
+  push:
+    paths:
+      - "omar-tech1-profile-repo.zip"
+      - ".github/workflows/bootstrap.yml"
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack generated files
+        run: |
+          if [ ! -f omar-tech1-profile-repo.zip ]; then
+            echo "nothing to unpack yet"
+            exit 0
+          fi
+          unzip -o omar-tech1-profile-repo.zip -d .
+          rm -f omar-tech1-profile-repo.zip
+          rm -f .github/workflows/bootstrap.yml
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+          else
+            git commit -m "chore: add generated profile files"
+            git push
+          fi
