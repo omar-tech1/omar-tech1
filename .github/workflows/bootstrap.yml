@@ -18,8 +18,10 @@ jobs:
             exit 0
           fi
           unzip -o omar-tech1-profile-repo.zip -d .
+          rm -f .github/workflows/profile-cards.yml
           rm -f omar-tech1-profile-repo.zip
           rm -f .github/workflows/bootstrap.yml
+          find . -path ./.git -prune -o -type f -print0 | xargs -0 chmod 644
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
