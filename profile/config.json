@@ -1,0 +1,164 @@
+{
+  "username": "omar-tech1",
+  "accent": "#E1141A",
+  "header": {
+    "name": "OMAR",
+    "role": "Frontend Developer",
+    "intro": "I turn ideas into websites and apps.",
+    "location": "Assiut, Egypt",
+    "photoCrop": {
+      "left": 267,
+      "top": 167,
+      "size": 460
+    }
+  },
+  "about": [
+    {
+      "message": "building ordering sites for local restaurants",
+      "when": "now"
+    },
+    {
+      "message": "learning backend with Node.js and Supabase",
+      "when": "this week"
+    },
+    {
+      "message": "going deeper on React with every project",
+      "when": "this month"
+    },
+    {
+      "message": "open to freelance frontend work",
+      "when": "open"
+    }
+  ],
+  "services": [
+    "restaurant ordering sites",
+    "brand and landing sites",
+    "dashboards",
+    "small business sites"
+  ],
+  "process": [
+    {
+      "label": "brief",
+      "detail": "goal, deadline, references"
+    },
+    {
+      "label": "build",
+      "detail": "react, one page at a time"
+    },
+    {
+      "label": "review",
+      "detail": "you check a live preview"
+    },
+    {
+      "label": "ship",
+      "detail": "deploy and hand over the repo"
+    }
+  ],
+  "stack": [
+    {
+      "name": "HTML",
+      "slug": "html5"
+    },
+    {
+      "name": "CSS",
+      "slug": "css"
+    },
+    {
+      "name": "JavaScript",
+      "slug": "javascript"
+    },
+    {
+      "name": "React",
+      "slug": "react"
+    },
+    {
+      "name": "Tailwind CSS",
+      "slug": "tailwindcss"
+    },
+    {
+      "name": "Vite",
+      "slug": "vite"
+    },
+    {
+      "name": "Git",
+      "slug": "git"
+    },
+    {
+      "name": "GitHub",
+      "slug": "github"
+    },
+    {
+      "name": "Supabase",
+      "slug": "supabase"
+    },
+    {
+      "name": "Figma",
+      "slug": "figma"
+    },
+    {
+      "name": "Node.js",
+      "slug": "nodedotjs"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Koshary Zaman",
+      "arabic": "كشري زمان",
+      "description": "Menu, cart and WhatsApp ordering for a koshary shop in Assiut",
+      "language": "CSS",
+      "languageColor": "#663399",
+      "tags": [
+        "restaurant",
+        "ordering",
+        "menu"
+      ],
+      "href": "https://github.com/omar-tech1/koshary-zaman"
+    },
+    {
+      "name": "SENIOR",
+      "description": "Clothing brand storefront with a scroll-driven film hero",
+      "tags": [
+        "clothing",
+        "storefront",
+        "scroll"
+      ],
+      "href": "https://linea-eg.vercel.app/senior/"
+    },
+    {
+      "name": "Bumble Burger",
+      "description": "Brand site for a burger restaurant",
+      "tags": [
+        "restaurant",
+        "brand"
+      ],
+      "href": ""
+    },
+    {
+      "name": "Mi3ad",
+      "arabic": "ميعاد",
+      "description": "Attendance app for university staff and teaching assistants",
+      "tags": [
+        "attendance",
+        "react"
+      ],
+      "href": ""
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "href": "https://github.com/omar-tech1"
+    },
+    {
+      "label": "Instagram",
+      "icon": "instagram",
+      "href": "https://www.instagram.com/3mar_14_mo7amed"
+    },
+    {
+      "label": "Email",
+      "icon": "gmail",
+      "href": "mailto:codemarvei11@gmail.com"
+    }
+  ]
+}
